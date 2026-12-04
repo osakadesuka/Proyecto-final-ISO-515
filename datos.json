@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Allan",
+    "apellido": "Ramirez",
+    "correo": "allan.ramirez@unapec.edu.do",
+    "genero": "Male",
+    "telefono": "8095550199",
+    "fecha_nacimiento": {
+      "dia": "15",
+      "mes": "May",
+      "anio": "2001"
+    },
+    "materias": ["Computer Science", "Maths"],
+    "hobbies": ["Sports", "Music"],
+    "imagen": "assets/perfil.png",
+    "direccion": "Av. Maximo Gomez #72, Santo Domingo, Republica Dominicana",
+    "estado": "NCR",
+    "ciudad": "Delhi"
+  }
+]
